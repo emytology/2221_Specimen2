@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>specimen Entwurf 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<main id="website">
+
+  <!-- LINKE SEITE -->
+  <div class="side left" id="sideLeft">
+    <div class="sections-track">
+
+      <!-- PROCESS -->
+      <section class="content-section about-section" data-section="about">
+        <div class="sticky-heading">
+          <h2>Process</h2>
+        </div>
+        <div class="section-content">
+          <div class="chat" data-chat-side="left"></div>
+        </div>
+      </section>
+
+      <!-- TYPEFACE -->
+      <section class="content-section font-section" data-section="font">
+        <div class="sticky-heading">
+          <h2>Typeface</h2>
+        </div>
+        <div class="section-content font-content">
+          <div class="font-display">
+            <div class="experiment-text">ZEN</div>
+
+            <div class="slider-wrapper">
+              <div class="slider-labels">
+                <span>Regular</span>
+                <span>Expression</span>
+              </div>
+              <input
+                class="expr-slider"
+                type="range"
+                min="0"
+                max="100"
+                value="0"
+                aria-label="Expression links"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LETTERS -->
+      <section class="content-section letters-section" data-section="letters">
+        <div class="sticky-heading">
+          <h2>Letters</h2>
+        </div>
+        <div class="section-content letters-content">
+          <div class="letter-position"></div>
+
+          <div class="letter-navigation">
+            <button class="letter-arrow letter-prev" type="button" aria-label="Vorheriger Buchstabe">&lt;</button>
+            <button class="letter-arrow letter-next" type="button" aria-label="Nächster Buchstabe">&gt;</button>
+          </div>
+
+          <div class="stroke-control">
+            <div class="slider-labels">
+              <span>Sharp</span>
+              <span>Blurred</span>
+            </div>
+            <input
+              class="stroke-slider"
+              type="range"
+              min="0"
+              max="100"
+              step="1"
+              value="0"
+              aria-label="Unschärfe links"
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- IMAGES -->
+      <section class="content-section images-section" data-section="images">
+        <div class="sticky-heading">
+          <h2>Images</h2>
+        </div>
+        <div class="section-content images-content">
+          <div class="image-feature">
+            <div class="image-description">
+              <p>Emy hat mit Schriftgestaltung eher wenig am Hut, bildet sich aber ein, zu sehen, wenn etwas gut aussieht. Sie macht das Specimen und dokumentiert den Prozess.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHARACTERS -->
+      <section class="content-section characters-section" data-section="characters">
+        <div class="sticky-heading">
+          <h2>Characters</h2>
+        </div>
+        <div class="section-content characters-content">
+          <div class="character-set"></div>
+
+          <div class="slider-wrapper characters-slider-wrapper">
+            <div class="slider-labels">
+              <span>Regular</span>
+              <span>Expression</span>
+            </div>
+            <input
+              class="expr-slider"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              aria-label="Expression Characters links"
+            >
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- RECHTE SEITE -->
+  <div class="side right" id="sideRight">
+    <div class="sections-track">
+
+      <!-- IMAGES -->
+      <section class="content-section images-section" data-section="images">
+        <div class="sticky-heading">
+          <h2>Images</h2>
+        </div>
+        <div class="section-content images-content">
+          <div class="image-feature">
+
+            <img
+              class="process-image"
+              src="assets/1122_Skizze_AI1.png"
+              alt="Weitere Skizze von Anton"
+            >
+
+            <img
+              class="process-image"
+              src="assets/1122_Skizze_AI.png"
+              alt="Skizze von Anton"
+            >
+
+            <div class="image-description">
+              <p>Anton malt und zeichnet überall. Auch wenn er eigentlich gerade etwas anderes macht. Früher hat er viel getaggt. Jetzt weniger, und er malt die Buchstaben auch langsam und ohne jederzeit wegrennen zu müssen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LETTERS -->
+      <section class="content-section letters-section" data-section="letters">
+        <div class="sticky-heading">
+          <h2>Letters</h2>
+        </div>
+        <div class="section-content letters-content">
+          <div class="letter-position"></div>
+
+          <div class="letter-navigation">
+            <button class="letter-arrow letter-prev" type="button" aria-label="Vorheriger Buchstabe">&lt;</button>
+            <button class="letter-arrow letter-next" type="button" aria-label="Nächster Buchstabe">&gt;</button>
+          </div>
+
+          <div class="stroke-control">
+            <div class="slider-labels">
+              <span>Sharp</span>
+              <span>Blurred</span>
+            </div>
+            <input
+              class="stroke-slider"
+              type="range"
+              min="0"
+              max="100"
+              step="1"
+              value="0"
+              aria-label="Unschärfe rechts"
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- CHARACTERS -->
+      <section class="content-section characters-section" data-section="characters">
+        <div class="sticky-heading">
+          <h2>Characters</h2>
+        </div>
+        <div class="section-content characters-content">
+          <div class="character-set"></div>
+
+          <div class="slider-wrapper characters-slider-wrapper">
+            <div class="slider-labels">
+              <span>Regular</span>
+              <span>Expression</span>
+            </div>
+            <input
+              class="expr-slider"
+              type="range"
+              min="0"
+              max="100"
+              value="100"
+              aria-label="Expression Characters rechts"
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESS -->
+      <section class="content-section about-section" data-section="about">
+        <div class="sticky-heading">
+          <h2>Process</h2>
+        </div>
+        <div class="section-content">
+          <div class="chat" data-chat-side="right"></div>
+        </div>
+      </section>
+
+      <!-- TYPEFACE -->
+      <section class="content-section font-section" data-section="font">
+        <div class="sticky-heading">
+          <h2>Typeface</h2>
+        </div>
+        <div class="section-content font-content">
+          <div class="font-display">
+            <div class="experiment-text">ZEN</div>
+
+            <div class="slider-wrapper">
+              <div class="slider-labels">
+                <span>Regular</span>
+                <span>Expression</span>
+              </div>
+              <input
+                class="expr-slider"
+                type="range"
+                min="0"
+                max="100"
+                value="100"
+                aria-label="Expression rechts"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- INDEX LINKS -->
+  <div class="index-ui" data-side="left">
+    <div class="index-menu">
+      <button class="index-toggle" type="button" aria-expanded="false" aria-controls="indexPanelLeft">Index</button>
+
+      <nav class="index-panel" id="indexPanelLeft" aria-label="Kategorien links" inert>
+        <button type="button" data-target="about">Process</button>
+        <button type="button" data-target="font">Typeface</button>
+        <button type="button" data-target="letters">Letters</button>
+        <button type="button" data-target="images">Images</button>
+        <button type="button" data-target="characters">Characters</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- INDEX RECHTS -->
+  <div class="index-ui" data-side="right">
+    <div class="index-menu">
+      <button class="index-toggle" type="button" aria-expanded="false" aria-controls="indexPanelRight">Index</button>
+
+      <nav class="index-panel" id="indexPanelRight" aria-label="Kategorien rechts" inert>
+        <button type="button" data-target="about">Process</button>
+        <button type="button" data-target="font">Typeface</button>
+        <button type="button" data-target="letters">Letters</button>
+        <button type="button" data-target="images">Images</button>
+        <button type="button" data-target="characters">Characters</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- GROSSE BUCHSTABEN -->
+  <div class="letters-layer" aria-hidden="true">
+    <div class="giant-letter" id="giantR">R</div>
+    <div class="giant-letter" id="giantE">E</div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="custom-cursor" id="cursorLeft"></div>
+  <div class="custom-cursor" id="cursorRight"></div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
